@@ -1,8 +1,171 @@
 const EVENT_DATA = [
+  /* === ДЕКАБРЬ 2026 (АКТУАЛЬНЫЕ) === */
+  {
+    "id": "diskretka-kr-2",
+    "subject": "diskretka",
+    "type": "Контрольная",
+    "date": "2026-12-08T10:00:00",
+    "active": true,
+    "theme": "amber",
+    "title": "Дискретная математика",
+    "tgLink": "https://t.me/+r4aFXNhfIe02Y2Ji",
+    "details": [
+      { "label": "Дата", "value": "8 Декабря" },
+      { "label": "Доборы", "value": "15.12 и 22.12", "class": "text-amber-400" },
+      { "label": "Формат", "value": "Контрольная работа", "borderNone": true }
+    ],
+    "rules": "<strong class='block mb-1'>Темы:</strong> Предикаты и кванторы; отображения и отношения; образы и прообразы; бинарные отношения.",
+    "files": []
+  },
+  {
+    "id": "proga-kr-3",
+    "subject": "proga",
+    "type": "Контрольная",
+    "date": "2026-12-09T10:00:00",
+    "active": true,
+    "theme": "emerald",
+    "title": "Программирование (Python)",
+    "tgLink": "https://t.me/+r4aFXNhfIe02Y2Ji",
+    "details": [
+      { "label": "Дата", "value": "9 Декабря (предварительно)" },
+      { "label": "Тема", "value": "Циклы", "class": "text-emerald-400" },
+      { "label": "Формат", "value": "6 заданий (3 теория + 3 практика)", "borderNone": true }
+    ],
+    "rules": "<strong class='block mb-1'>Структура работы:</strong> 1) определение; 2) алгоритмы + реализация; 3) определение + программа; 4) последовательность чисел; 5) бесконечная сумма + рек. соотношение полностью; 6) конечная сумма + рек. соотношение части слагаемого.<br><span class='block mt-1 text-gray-400'>В разборе: трассировочная таблица, рек. соотношения, else в циклах, break/continue, флаг, Евклид (НОД/НОК), формула Герона, машинный эпсилон, факторизация, простота числа.</span>",
+    "files": [
+      {
+        "name": "Скачать разбор (.ipynb)",
+        "href": "https://drive.google.com/uc?export=download&id=14WVp98Nlmbzz_YKsuX0vMD-gaswqzmTj",
+        "directDownload": true,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "matan-retakes",
+    "subject": "matan",
+    "type": "Пересдача",
+    "date": "2026-12-12T10:00:00",
+    "active": true,
+    "theme": "purple",
+    "title": "Математический анализ",
+    "tgLink": "https://t.me/+r4aFXNhfIe02Y2Ji",
+    "details": [
+      { "label": "Дата", "value": "12 Декабря (предварительно)", "sub": "Пересдачу КР-1 с 05.12 перенесли на неделю" },
+      { "label": "Формат", "value": "Сразу две пересдачи (КР-1 и КР-2)" },
+      { "label": "Потолок баллов", "value": "Максимум 75%", "class": "text-amber-400", "borderNone": true }
+    ],
+    "rules": "<strong class='block mb-1'>Материалы:</strong> Демо-варианты КР-1 и КР-2, а также файл со всеми реальными вариантами первой контрольной.",
+    "files": [
+      {
+        "name": "Демо КР-1 + КР-2",
+        "href": "https://drive.google.com/file/d/1rL28FoMPhegyE37RsDj6NsgmR3LChBP6/view?usp=drivesdk",
+        "recommended": true
+      },
+      {
+        "name": "Все варианты КР-1",
+        "href": "https://drive.google.com/file/d/1c2pdOVwm7mg4C83xUW22KREfY5Bv_0El/view?usp=drivesdk"
+      }
+    ]
+  },
+  {
+    "id": "matan-kr-3",
+    "subject": "matan",
+    "type": "Контрольная 3",
+    "date": "2026-12-14T10:00:00",
+    "active": true,
+    "theme": "purple",
+    "title": "Математический анализ",
+    "tgLink": "https://t.me/+r4aFXNhfIe02Y2Ji",
+    "details": [
+      { "label": "Дата", "value": "14 Декабря" },
+      { "label": "Статус", "value": "Инфа уточняется", "class": "text-purple-300", "borderNone": true }
+    ],
+    "rules": "<strong class='block mb-1'>Примечание:</strong> Точной информации по количеству заданий и демо-варианту пока нет. Материалы появятся здесь по мере поступления.",
+    "files": []
+  },
+  {
+    "id": "diskretka-dobor-1",
+    "subject": "diskretka",
+    "type": "Добор",
+    "date": "2026-12-15T10:00:00",
+    "scheduleOnly": true,
+    "active": true,
+    "theme": "amber",
+    "title": "Дискретная математика",
+    "details": [
+      { "label": "Дата", "value": "15 Декабря" }
+    ],
+    "files": []
+  },
+  {
+    "id": "diskretka-dobor-2",
+    "subject": "diskretka",
+    "type": "Добор",
+    "date": "2026-12-22T10:00:00",
+    "scheduleOnly": true,
+    "active": true,
+    "theme": "amber",
+    "title": "Дискретная математика",
+    "details": [
+      { "label": "Дата", "value": "22 Декабря" }
+    ],
+    "files": []
+  },
+  {
+    "id": "matan-kollok-2",
+    "subject": "matan",
+    "type": "Коллоквиум 2",
+    "date": "2026-12-22T08:50:00",
+    "active": true,
+    "theme": "purple",
+    "title": "Математический анализ",
+    "tgLink": "https://t.me/+r4aFXNhfIe02Y2Ji",
+    "details": [
+      { "label": "Дата", "value": "22 Декабря", "sub": "Время по группам уточняется" },
+      { "label": "С собой", "value": "Паспорт / студак / права" },
+      { "label": "Формат", "value": "4 вопроса (без доказательств, с преамбулами)" },
+      { "label": "Программа", "value": "8 тем (30 вопросов)", "class": "text-purple-300", "borderNone": true }
+    ],
+    "rules": "<strong class='block mb-1'>Правила (предварительно):</strong> Опоздание = осечка всей группе. Выходить нельзя. За телефон - удаление. При сомнениях могут спросить по всей программе. Точная разбалловка и перевод в БРС уточняются.<br><span class='block mt-1 text-gray-400'>Разделы: дифференцируемость и производная, параметрические функции, основные теоремы (Ролля, Лагранжа, Коши), формула Тейлора, монотонность, экстремумы, выпуклость и перегибы, асимптоты.</span>",
+    "files": [
+      {
+        "name": "Программа (30 вопр.)",
+        "href": "https://drive.google.com/file/d/1UdaD9pdEXgAopIgHGzUGJqRT664EtKQy/view?usp=drivesdk",
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "algem-kollok-2",
+    "subject": "algem",
+    "type": "Коллоквиум 2",
+    "date": null,
+    "active": true,
+    "theme": "cyan",
+    "title": "Алгебра и Геометрия",
+    "tgLink": "https://t.me/+r4aFXNhfIe02Y2Ji",
+    "details": [
+      { "label": "Дата", "value": "Уточняется", "sub": "Контрольная и коллоквиум - даты уточняются" },
+      { "label": "Формат", "value": "Письменно-устный (1 пара)", "class": "text-cyan-400" },
+      { "label": "Структура", "value": "5 вопросов (2 с док-вом, 3 без)" },
+      { "label": "Максимум", "value": "20 баллов", "class": "text-emerald-400", "borderNone": true }
+    ],
+    "rules": "<strong class='block mb-1'>Программа (2 раздела, 24 вопроса):</strong> IV. Комплексные числа (7 вопр.: формы, модуль, сопряжение, формулы Эйлера и Муавра, корни n-й степени). V. Многочлены (17 вопр.: степень, деление с остатком, НОД/Евклид, Безу, кратность, разложение над C и R, Виет, Горнер, рац. корни).",
+    "files": [
+      {
+        "name": "Программа (24 вопр.)",
+        "href": "https://drive.google.com/file/d/1POU4bgs9GoiMRkj2Fl0kLkb4mfDbwIgZ/view?usp=drivesdk",
+        "recommended": true
+      }
+    ]
+  },
+
+  /* === НОЯБРЬ 2026 (АРХИВ) === */
   {
     "id": "matan",
     "subject": "matan",
-    "type": "Коллоквиум",
+    "type": "Коллоквиум 1",
     "date": "2026-11-10T08:50:00",
     "active": true,
     "theme": "purple",
@@ -14,7 +177,7 @@ const EVENT_DATA = [
       { "label": "Структура", "value": "Без доказательств (с преамбулами)" },
       { "label": "Для зачета", "value": "10 баллов (11 БРС)", "class": "text-emerald-400", "borderNone": true }
     ],
-    "rules": "<strong class=' block mb-1'>Строгие правила:</strong> С собой паспорт/студак. Опоздание = осечка группе. Выходить нельзя. За телефон - удаление. Программа: 11 тем (39 вопросов).",
+    "rules": "<strong class='block mb-1'>Строгие правила:</strong> С собой паспорт/студак. Опоздание = осечка группе. Выходить нельзя. За телефон - удаление. Программа: 11 тем (39 вопросов).",
     "files": [
       { "name": "Шпора", "href": "https://drive.google.com/file/d/15_DR84ognN2g6O5Ee6FokBfqKPBMLA-Y/view?usp=drive_link" },
       { "name": "Шпора +", "href": "https://drive.google.com/file/d/1QBHSBJ9bVlpnN6DkQNQ04JAuThn0IPPP/view?usp=drive_link" },
@@ -47,7 +210,7 @@ const EVENT_DATA = [
   {
     "id": "algem",
     "subject": "algem",
-    "type": "Коллоквиум",
+    "type": "Коллоквиум 1",
     "date": "2026-11-13T10:00:00",
     "active": true,
     "theme": "cyan",
@@ -72,7 +235,7 @@ const EVENT_DATA = [
   {
     "id": "matan-kr",
     "subject": "matan",
-    "type": "Контрольная",
+    "type": "Контрольная 2",
     "date": "2026-11-16T08:00:00",
     "active": true,
     "theme": "purple",
